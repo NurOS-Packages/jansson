@@ -1,0 +1,27 @@
+{
+    "name": "jansson",
+    "version": "2.14",
+    "type": "binary",
+    "architecture": "x86_64",
+    "description": "C library for encoding, decoding and manipulating JSON data",
+    "maintainer": "AnmiTaliDev <anmitali198@gmail.com>",
+    "license": "MIT",
+    "tags": [
+        "json",
+        "library",
+        "c",
+        "parser",
+        "development"
+    ],
+    "homepage": "https://digip.org/jansson/",
+    "dependencies": [
+        "glibc"
+    ],
+    "conflicts": [],
+    "provides": [
+        "libjson",
+        "json-c-alternative"
+    ],
+    "replaces": [],
+    "conf": []
+}
